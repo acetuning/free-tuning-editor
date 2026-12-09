@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: First map workshop
+    url: https://github.com/acetuning/free-tuning-editor/blob/main/docs/workshop.md
+    about: Follow an edit from a map cell to its bytes in the original teaching image.
+  - name: Report a security concern
+    url: https://github.com/acetuning/free-tuning-editor/blob/main/SECURITY.md
+    about: Arrange a private reporting channel before sharing technical details.

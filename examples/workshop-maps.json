@@ -1,0 +1,125 @@
+{
+  "format": "tunersbay.map-pack",
+  "version": 1,
+  "maps": [
+    {
+      "name": "Load response",
+      "offset": 130,
+      "rows": 11,
+      "cols": 14,
+      "dtype": "u16",
+      "endian": "little",
+      "factor": 0.1,
+      "bias": 0.0,
+      "unit": "a.u.",
+      "x": {
+        "name": "Load",
+        "unit": "a.u.",
+        "offset": 102,
+        "dtype": "u16",
+        "endian": "little",
+        "factor": 1.0,
+        "bias": 0.0,
+        "values": [],
+        "stride": 0
+      },
+      "y": {
+        "name": "Speed",
+        "unit": "rpm",
+        "offset": 80,
+        "dtype": "u16",
+        "endian": "little",
+        "factor": 1.0,
+        "bias": 0.0,
+        "values": [],
+        "stride": 0
+      },
+      "row_stride": 0,
+      "column_major": false,
+      "description": "Synthetic surface with file-backed axes; physical value = raw × 0.1."
+    },
+    {
+      "name": "Response curve",
+      "offset": 768,
+      "rows": 1,
+      "cols": 10,
+      "dtype": "u16",
+      "endian": "little",
+      "factor": 1.0,
+      "bias": 0.0,
+      "unit": "%",
+      "x": {
+        "name": "Input",
+        "unit": "%",
+        "offset": null,
+        "dtype": "u16",
+        "endian": "little",
+        "factor": 1.0,
+        "bias": 0.0,
+        "values": [
+          0,
+          10,
+          20,
+          30,
+          40,
+          50,
+          60,
+          70,
+          80,
+          90
+        ],
+        "stride": 0
+      },
+      "y": {
+        "name": "",
+        "unit": "",
+        "offset": null,
+        "dtype": "u16",
+        "endian": "little",
+        "factor": 1.0,
+        "bias": 0.0,
+        "values": [],
+        "stride": 0
+      },
+      "row_stride": 0,
+      "column_major": false,
+      "description": "Synthetic 1D curve with fixed breakpoints."
+    },
+    {
+      "name": "Reference gain",
+      "offset": 832,
+      "rows": 1,
+      "cols": 1,
+      "dtype": "u16",
+      "endian": "little",
+      "factor": 0.01,
+      "bias": 0.0,
+      "unit": "a.u.",
+      "x": {
+        "name": "",
+        "unit": "",
+        "offset": null,
+        "dtype": "u16",
+        "endian": "little",
+        "factor": 1.0,
+        "bias": 0.0,
+        "values": [],
+        "stride": 0
+      },
+      "y": {
+        "name": "",
+        "unit": "",
+        "offset": null,
+        "dtype": "u16",
+        "endian": "little",
+        "factor": 1.0,
+        "bias": 0.0,
+        "values": [],
+        "stride": 0
+      },
+      "row_stride": 0,
+      "column_major": false,
+      "description": "One unsigned 16-bit coefficient with linear scaling."
+    }
+  ]
+}

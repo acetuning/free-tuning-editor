@@ -1,0 +1,75 @@
+{
+  "vendor": {
+    "id": "delphi",
+    "aliases": [
+      "DELPHI"
+    ]
+  },
+  "map_rules": {
+    "preferred_shapes": [
+      {
+        "rows": 16,
+        "cols": 16,
+        "axis_bytes": 64,
+        "table_bytes": 512,
+        "total_bytes": 576
+      },
+      {
+        "rows": 20,
+        "cols": 16,
+        "axis_bytes": 72,
+        "table_bytes": 640,
+        "total_bytes": 712
+      },
+      {
+        "rows": 16,
+        "cols": 10,
+        "axis_bytes": 52,
+        "table_bytes": 320,
+        "total_bytes": 372
+      },
+      {
+        "rows": 10,
+        "cols": 16,
+        "axis_bytes": 52,
+        "table_bytes": 320,
+        "total_bytes": 372
+      },
+      {
+        "rows": 12,
+        "cols": 12,
+        "axis_bytes": 48,
+        "table_bytes": 288,
+        "total_bytes": 336
+      },
+      {
+        "rows": 10,
+        "cols": 8,
+        "axis_bytes": 36,
+        "table_bytes": 160,
+        "total_bytes": 196
+      },
+      {
+        "rows": 8,
+        "cols": 10,
+        "axis_bytes": 36,
+        "table_bytes": 160,
+        "total_bytes": 196
+      }
+    ],
+    "axis_units": {
+      "x_axis": {
+        "semantic": "engine_speed",
+        "unit": "rpm"
+      },
+      "y_axis": {
+        "semantic": "unknown",
+        "unit": "raw_u16"
+      },
+      "table": {
+        "semantic": "unknown",
+        "unit": "raw_u16"
+      }
+    }
+  }
+}

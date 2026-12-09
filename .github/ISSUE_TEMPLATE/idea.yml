@@ -1,0 +1,17 @@
+name: Feature or teaching idea
+description: Suggest an editor improvement, workshop exercise or documentation change.
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: What are you trying to do or learn?
+      description: Describe the workflow or the part of a lesson that needs clarification.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What change would help?
+      description: A concrete example or an expected result makes the idea easier to discuss.
+    validations:
+      required: true

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tunersbay"
+version = "0.3.2"
+description = "Free offline ECU map editor for Windows and macOS, built as a community weekend project."
+requires-python = ">=3.10"
+license = {text = "GPL-3.0-or-later"}
+dependencies = ["PySide6-Essentials==6.11.3"]
+
+[project.optional-dependencies]
+build = ["pyinstaller==6.22.3", "pytest>=8,<10"]
+
+[project.gui-scripts]
+tunersbay = "tunersbay.app:main"
+
+[project.urls]
+Repository = "https://github.com/acetuning/free-tuning-editor"
+Releases = "https://github.com/acetuning/free-tuning-editor/releases"
+Issues = "https://github.com/acetuning/free-tuning-editor/issues"
+
+[tool.setuptools.packages.find]
+include = ["tunersbay*"]
+
+[tool.setuptools.package-data]
+tunersbay = ["bin/*", "assets/*"]
+
+[tool.setuptools.data-files]
+"share/tunersbay/docs" = ["docs/*.md"]
+"share/tunersbay/examples" = ["examples/*"]

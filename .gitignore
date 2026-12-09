@@ -1,0 +1,16 @@
+.venv/
+.cache/
+.build/
+build/
+dist/
+release/
+/Map database/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+*.egg-info/
+tunersbay/bin/tunersbay-engine*
+tunersbay/bin/xdfkit*
+native/detector/target/

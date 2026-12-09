@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a problem using the native editor on Windows or macOS.
+body:
+  - type: input
+    id: version
+    attributes:
+      label: App version or commit
+      placeholder: "For example, 0.3.2"
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Operating system and architecture
+      placeholder: "For example, Windows 11 x64 or macOS 15 on Apple silicon"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Name the file type, tab and menu command. Try the teaching project if it demonstrates the behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed result
+      description: Include the exact error text if one appeared. Share only synthetic or redistributable examples.
+    validations:
+      required: true

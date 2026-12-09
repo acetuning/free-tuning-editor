@@ -1,0 +1,43 @@
+ASAP2_VERSION 1 71
+/begin PROJECT Classroom "Synthetic calibration image"
+  /begin MODULE Workshop "Readable map definitions for Workshop.bin"
+    /begin MOD_COMMON "File offsets start at zero"
+      BYTE_ORDER MSB_LAST
+      ALIGNMENT_WORD 2
+    /end MOD_COMMON
+    /begin COMPU_METHOD Tenths "Response from raw counts" LINEAR "%6.1" "a.u."
+      COEFFS_LINEAR 0.1 0
+    /end COMPU_METHOD
+    /begin COMPU_METHOD Hundredths "Gain from raw counts" LINEAR "%6.2" "a.u."
+      COEFFS_LINEAR 0.01 0
+    /end COMPU_METHOD
+    /begin RECORD_LAYOUT Surface
+      AXIS_PTS_Y 1 UWORD INDEX_INCR DIRECT
+      AXIS_PTS_X 2 UWORD INDEX_INCR DIRECT
+      FNC_VALUES 3 UWORD ROW_DIR DIRECT
+    /end RECORD_LAYOUT
+    /begin RECORD_LAYOUT ScalarOrCurve
+      FNC_VALUES 1 UWORD ROW_DIR DIRECT
+    /end RECORD_LAYOUT
+    /begin CHARACTERISTIC Load_response "Teaching surface with two file-backed axes"
+      MAP 0x50 Surface 0 Tenths 0 6553.5
+      /begin AXIS_DESCR STD_AXIS NO_INPUT_QUANTITY NO_COMPU_METHOD 14 40 365
+        PHYS_UNIT "a.u."
+      /end AXIS_DESCR
+      /begin AXIS_DESCR STD_AXIS NO_INPUT_QUANTITY NO_COMPU_METHOD 11 1000 4200
+        PHYS_UNIT "rpm"
+      /end AXIS_DESCR
+    /end CHARACTERISTIC
+    /begin CHARACTERISTIC Response_curve "Ten fixed breakpoints"
+      CURVE 0x300 ScalarOrCurve 0 NO_COMPU_METHOD 0 100
+      PHYS_UNIT "%"
+      /begin AXIS_DESCR FIX_AXIS NO_INPUT_QUANTITY NO_COMPU_METHOD 10 0 90
+        FIX_AXIS_PAR_DIST 0 10 10
+        PHYS_UNIT "%"
+      /end AXIS_DESCR
+    /end CHARACTERISTIC
+    /begin CHARACTERISTIC Reference_gain "Single coefficient"
+      VALUE 0x340 ScalarOrCurve 0 Hundredths 0 655.35
+    /end CHARACTERISTIC
+  /end MODULE
+/end PROJECT

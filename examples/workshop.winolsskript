@@ -1,0 +1,11 @@
+// The workshop stores the reference gain as 500 little-endian units of 0.01.
+requires_hexdump
+requires_winols "5.09"
+replace_mode absolute
+begin_requires
+  search gain eLoHi 0x340 0 0% "500"
+end_requires
+begin_executable
+  search gain eLoHi 0x340 0 0% "500"
+  replace gain eLoHi 0x340 best absolute "525"
+end_executable

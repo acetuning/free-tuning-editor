@@ -1,0 +1,35 @@
+name: Map import or recognition
+description: Report a map with unexpected dimensions, location, scaling or recognition.
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Editor version, operating system and CPU architecture
+    validations:
+      required: true
+  - type: input
+    id: format
+    attributes:
+      label: File format or search mode
+      placeholder: "For example, A2L with a raw BIN or structural search on Gallery.bin"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should the editor show?
+      description: Give the file offset, rows, columns, data type, byte order and scale when known. Identify ECU addresses separately.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What did the editor show?
+      description: Include the import settings, actual result and any warning text.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Minimal teaching example
+      description: A small synthetic fixture, a byte sequence or steps using an example in this repository are welcome. Share only material you can redistribute.

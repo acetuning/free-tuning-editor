@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.bin binary
+*.ori binary
+*.mod binary
+*.kp binary
+*.ols binary
+*.tbproj binary
+*.zip binary
+*.png binary
+*.ico binary
+*.icns binary

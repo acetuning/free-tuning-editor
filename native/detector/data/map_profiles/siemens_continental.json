@@ -1,0 +1,76 @@
+{
+  "vendor": {
+    "id": "siemens_continental",
+    "aliases": [
+      "SIEMENS",
+      "CONTINENTAL"
+    ]
+  },
+  "map_rules": {
+    "preferred_shapes": [
+      {
+        "rows": 16,
+        "cols": 16,
+        "axis_bytes": 64,
+        "table_bytes": 512,
+        "total_bytes": 576
+      },
+      {
+        "rows": 16,
+        "cols": 12,
+        "axis_bytes": 56,
+        "table_bytes": 384,
+        "total_bytes": 440
+      },
+      {
+        "rows": 12,
+        "cols": 16,
+        "axis_bytes": 56,
+        "table_bytes": 384,
+        "total_bytes": 440
+      },
+      {
+        "rows": 10,
+        "cols": 10,
+        "axis_bytes": 40,
+        "table_bytes": 200,
+        "total_bytes": 240
+      },
+      {
+        "rows": 8,
+        "cols": 16,
+        "axis_bytes": 48,
+        "table_bytes": 256,
+        "total_bytes": 304
+      },
+      {
+        "rows": 16,
+        "cols": 8,
+        "axis_bytes": 48,
+        "table_bytes": 256,
+        "total_bytes": 304
+      },
+      {
+        "rows": 12,
+        "cols": 12,
+        "axis_bytes": 48,
+        "table_bytes": 288,
+        "total_bytes": 336
+      }
+    ],
+    "axis_units": {
+      "x_axis": {
+        "semantic": "engine_speed",
+        "unit": "rpm"
+      },
+      "y_axis": {
+        "semantic": "unknown",
+        "unit": "raw_u16"
+      },
+      "table": {
+        "semantic": "unknown",
+        "unit": "raw_u16"
+      }
+    }
+  }
+}
