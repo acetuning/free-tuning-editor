@@ -2,7 +2,7 @@
 
 Tuner'sBay is a free, open-source ECU calibration editor for **Windows and macOS**.
 
-I started building it about two years ago as a personal coding project. I'd always wanted to make my own ECU map editor. My priorities have since shifted, so I'm sharing the source in the hope that someone else can learn from it, put it to good use, or take it further.
+I started building Tuner'sBay about two years ago because I'd always wanted to make my own ECU map editor. The plan was for it to become the foundation of a larger tuning platform, which eventually moved to the browser. My priorities shifted, so I'm sharing the desktop editor in the hope that someone else will find it useful or take it further.
 
 The included workshop lets you follow one value from a 3D surface to the two bytes that store it. You can try it with the example files before opening firmware of your own.
 
