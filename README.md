@@ -1,6 +1,10 @@
 # Tuner'sBay — Free ECU Map Editor
 
-Tuner'sBay is an open-source calibration editor for **Windows and macOS**. It started as a weekend project for people who want to learn ECU tuning. The included workshop lets you follow one value all the way from a 3D surface to the two bytes that store it. You can try it before bringing a firmware file of your own.
+Tuner'sBay is a free, open-source ECU calibration editor for **Windows and macOS**.
+
+I started building it about two years ago as a personal coding project. I'd always wanted to make my own ECU map editor. My priorities have since shifted, so I'm sharing the source in the hope that someone else can learn from it, put it to good use, or take it further.
+
+The included workshop lets you follow one value from a 3D surface to the two bytes that store it. You can try it with the example files before opening firmware of your own.
 
 The editor runs offline. Python and Qt Widgets draw the graphs locally in a light, Windows Forms-inspired interface. On Windows the app uses Qt's Windows Vista widget style when available. A Rust engine scans ECU binary files for potential maps and reads calibration formats.
 
@@ -80,4 +84,4 @@ To build a standalone app on the target operating system, run `python scripts/bu
 
 A small synthetic file that shows a missed map, a clearer explanation of an axis or a fix tested on another Mac can all help someone learn. The contribution guide explains how to share each one. [Contributing](CONTRIBUTING.md) · [Report an issue](https://github.com/acetuning/free-tuning-editor/issues/new/choose) · [Security reports](SECURITY.md) · [Release history](CHANGELOG.md)
 
-Tuner'sBay and its original teaching fixtures are licensed under **GPL-3.0-or-later**. Bundled libraries and readers carry their own notices. [Project license](LICENSE) · [Third-party notices](THIRD_PARTY.md)
+You can use, modify, and share Tuner'sBay and its original teaching files under the **GNU General Public License v3.0 or later** (`GPL-3.0-or-later`). If you distribute a modified version, make its corresponding source available to recipients under the GPL. Bundled libraries and readers carry their own notices. [Project license](LICENSE) · [Third-party notices](THIRD_PARTY.md)
