@@ -2,7 +2,7 @@
 
 ## 0.3.2
 
-- The desktop editor adopts a light, classic Windows Forms-inspired palette. Windows uses Qt's Windows Vista widget style when available.
+- Tables, the hexdump, and plots use a light color palette.
 - The repository includes platform-specific launch instructions, an English introduction to the workshop, contribution guidance and issue templates.
 
 ## 0.3.1

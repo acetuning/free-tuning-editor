@@ -6,7 +6,7 @@ I started building it about two years ago as a personal coding project. I'd alwa
 
 The included workshop lets you follow one value from a 3D surface to the two bytes that store it. You can try it with the example files before opening firmware of your own.
 
-The editor runs offline. Python and Qt Widgets draw the graphs locally in a light, Windows Forms-inspired interface. On Windows the app uses Qt's Windows Vista widget style when available. A Rust engine scans ECU binary files for potential maps and reads calibration formats.
+The editor runs offline. You can edit calibration tables and inspect maps in 2D and 3D. A Rust engine scans ECU binaries for potential maps and reads calibration formats.
 
 ![The synthetic Load response map open in the native Windows editor](docs/images/workshop-windows.png)
 
